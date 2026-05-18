@@ -1,0 +1,68 @@
+[
+  {
+    "name": "sensor_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Unique identifier for the sensor device"
+  },
+  {
+    "name": "window_start",
+    "type": "TIMESTAMP",
+    "mode": "REQUIRED",
+    "description": "Start of the 1-minute aggregation window"
+  },
+  {
+    "name": "window_end",
+    "type": "TIMESTAMP",
+    "mode": "REQUIRED",
+    "description": "End of the 1-minute aggregation window"
+  },
+  {
+    "name": "avg_temperature",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Average temperature over the window in celsius"
+  },
+  {
+    "name": "avg_pressure",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Average pressure over the window in hPa"
+  },
+  {
+    "name": "avg_vibration",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Average vibration over the window in mm/s"
+  },
+  {
+    "name": "avg_battery",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Average battery level over the window"
+  },
+  {
+    "name": "min_battery",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Minimum battery level seen in the window"
+  },
+  {
+    "name": "max_temperature",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Maximum temperature seen in the window"
+  },
+  {
+    "name": "reading_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Number of sensor readings in the window"
+  },
+  {
+    "name": "anomaly_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Number of anomalous readings detected in the window"
+  }
+]

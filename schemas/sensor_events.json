@@ -1,0 +1,50 @@
+[
+  {
+    "name": "sensor_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Unique identifier for the sensor device"
+  },
+  {
+    "name": "timestamp",
+    "type": "TIMESTAMP",
+    "mode": "REQUIRED",
+    "description": "When the sensor reading was taken"
+  },
+  {
+    "name": "temperature",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Temperature reading in celsius"
+  },
+  {
+    "name": "pressure",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Pressure reading in hPa"
+  },
+  {
+    "name": "vibration",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Vibration reading in mm/s"
+  },
+  {
+    "name": "battery_level",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Battery level as a percentage 0-100"
+  },
+  {
+    "name": "location",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Physical location label of the sensor"
+  },
+  {
+    "name": "status",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Sensor status: normal, warning, or critical"
+  }
+]
